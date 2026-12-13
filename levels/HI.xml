@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="640" height="480" levelName="HI" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" />
+  </layer>
+  <layer name="Objects">
+    <target x="400" y="354" />
+    <candy x="226" y="150" isDriven="false" candyNumber="0" />
+    <grab x="225" y="61" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <pump x="110" y="153" angle="0" />
+    <sock x="389" y="148" group="0" angle="180" />
+    <bubble x="229" y="329" />
+    <spike1 x="233" y="236" angle="0" size="1" toggled="false" />
+    <spike1 x="398" y="244" angle="0" size="1" toggled="false" />
+    <spike1 x="317" y="239" angle="0" size="1" toggled="false" />
+    <sock x="177" y="344" group="0" angle="0" />
+    <spike1 x="216" y="385" angle="0" size="1" toggled="false" />
+    <spike1 x="301" y="350" angle="0" size="1" toggled="false" />
+    <spike1 x="312" y="266" angle="0" size="1" toggled="false" />
+    <gravitySwitch x="546" y="226" />
+    <star x="177" y="123" timeout="-1" />
+    <star x="332" y="87" timeout="-1" />
+    <star x="222" y="272" timeout="-1" />
+    <pump x="162" y="272" angle="0" />
+    <pump x="229" y="401" angle="-90" />
+    <pump x="388" y="271" angle="180" />
+  </layer>
+</map>
