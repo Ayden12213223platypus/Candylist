@@ -6,9 +6,7 @@
   "description": "Made for Kaizo Level Contest 2.",
   "download": "levels/thingamajig%20factory.xml",
   "image": "images/thingamajig%20factory.webp",
-  "tags": [
-    "pauseless", "gravity", "pumps", "fast", "complicated"
-  ],
+  "tags": ["pauseless", "gravity", "pumps", "fast", "complicated"],
   "records": [
     {
       "user": "Sami9",
@@ -16,7 +14,7 @@
     },
     {
       "user": "Fachi",
-      "link": "https://youtu.be/5F27liJtgk4?si=i0C9WGHQ9-oOJaiW"
+      "link": "https://www.youtube.com/watch?v=5F27liJtgk4"
     }
   ]
 }

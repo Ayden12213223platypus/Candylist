@@ -2,12 +2,10 @@
   "name": "Percision Tactics 3 Stars (Pauseless)",
   "creators": ["Limeapple"],
   "verifier": "Limeapple",
-  "verification": "https://youtu.be/YJwOwEX_V8w",
+  "verification": "https://www.youtube.com/watch?v=YJwOwEX_V8w",
   "description": "",
   "download": "levels/Percision%20Tactics.xml",
   "image": "images/Percision%20Tactics.webp",
-  "tags": [
-    "pauseless", "pumps", "precision", "fast"
-  ],
+  "tags": ["pauseless", "pumps", "precision", "fast"],
   "records": []
 }

@@ -6,21 +6,19 @@
   "descrpton": "Level uses objects only available on Mobile or Cut The Rope DX",
   "download": "levels/Crossing%20border.xml",
   "image": "images/Crossing%20border.webp",
-  "tags": [
-    "pauseless", "gimmick", "precision", "short"
-  ],
+  "tags": ["pauseless", "gimmick", "precision", "short"],
   "records": [
     {
       "user": "ploliugoy",
-      "link": "https://youtu.be/ZlJ2mgvglQ4?si=pJMFXOfavJukv2_7"
+      "link": "https://www.youtube.com/watch?v=ZlJ2mgvglQ4"
     },
     {
       "user": "Yip",
-      "link": "https://youtu.be/dl2ayPMUCsc"
+      "link": "https://www.youtube.com/watch?v=dl2ayPMUCsc"
     },
     {
       "user": "Fachi",
-      "link": "https://youtu.be/GCoRfn0zy9o?si=tku_CT8akyZkxrXg"
+      "link": "https://www.youtube.com/watch?v=GCoRfn0zy9o"
     }
   ]
 }

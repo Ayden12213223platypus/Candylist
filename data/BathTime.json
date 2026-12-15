@@ -5,9 +5,7 @@
   "verification": "https://www.youtube.com/watch?v=a445GKx_RY0",
   "download": "levels/Bath%20time.xml",
   "image": "images/Bath%20time.webp",
-  "tags": [
-    "pauseless", "pumps", "fast", "short"
-  ],
+  "tags": ["pauseless", "pumps", "fast", "short"],
   "records": [
     {
       "user": "MinhPi",
@@ -27,7 +25,7 @@
     },
     {
       "user": "KONDUCKTOR",
-      "link": "https://youtu.be/R3Rs59PyCdI?si=Qui2kr_-ZjkqR3EE"
+      "link": "https://www.youtube.com/watch?v=R3Rs59PyCdI"
     }
   ]
 }

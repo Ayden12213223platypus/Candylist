@@ -6,13 +6,11 @@
   "description": "",
   "download": "levels/THE%20EVIL%20CHUZZLE%20CASTLE%20_%20GRIEF.xml",
   "image": "images/THE%20EVIL%20CHUZZLE%20CASTLE%20_%20GRIEF.webp",
-  "tags": [
-    "pauses", "gravity", "fast"
-  ],
+  "tags": ["pauses", "gravity", "fast"],
   "records": [
     {
       "user": "Yip",
-      "link": "https://youtu.be/olS2BQsaXA4"
+      "link": "https://www.youtube.com/watch?v=olS2BQsaXA4"
     }
   ]
 }

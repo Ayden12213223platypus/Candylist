@@ -2,12 +2,10 @@
   "name": "Kaizo Cutter: Screen Crunch 3 Stars",
   "creators": ["electroproton"],
   "verifier": "Limeapple",
-  "verification": "https://youtu.be/AbkwOjZHLgE?si=-CT_v_PKxwktiK_s",
+  "verification": "https://www.youtube.com/watch?v=AbkwOjZHLgE",
   "download": "levels/Kaizo%20Cutter_%20Screen%20Crunch.xml",
   "image": "images/Kaizo%20Cutter_%20Screen%20Crunch.webp",
-  "tags": [
-    "pauseless", "gravity", "precision"
-  ],
+  "tags": ["pauseless", "gravity", "precision"],
   "records": [
     {
       "user": "Skurry",

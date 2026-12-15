@@ -1,18 +1,16 @@
 {
-  "name": "Your Level Name",
-  "creators": ["author"],
-  "verifier": "verifier name",
-  "verification": "https://youtu.be/dQw4w9WgXcQ?si=YOabyMfv_tiXckKp",
-  "description": "foobar",
+  "name": "Level Name",
+  "creators": ["Creator Name"],
+  "verifier": "Verifier Name",
+  "verification": "https://www.youtube.com/watch?v=example",
+  "description": "Example description.",
   "download": "levels/levelname.xml",
   "image": "images/levelname.webp",
-  "tags": [
-
-  ],
+  "tags": [],
   "records": [
     {
-      "user": "example",
-      "link": "link example"
+      "user": "Example User",
+      "link": "https://www.youtube.com/watch?v=example"
     }
   ]
 }

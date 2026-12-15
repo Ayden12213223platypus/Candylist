@@ -6,13 +6,11 @@
   "description": "",
   "download": "levels/4%20pounds%20of%20pig%20lard.xml",
   "image": "images/4%20pounds%20of%20pig%20lard.webp",
-  "tags": [
-"pumps", "pauseless", "short"
-  ],
+  "tags": ["pumps", "pauseless", "short"],
   "records": [
     {
       "user": "Yip",
-      "link": "https://youtu.be/i0cQKcLg98U"
+      "link": "https://www.youtube.com/watch?v=i0cQKcLg98U"
     },
     {
       "user": "Fachi",
@@ -20,11 +18,11 @@
     },
     {
       "user": "Limeapple",
-      "link": "https://youtu.be/BoFv6mlU5Uc?si=Pi-a0Q2rDmVqmnol"
+      "link": "https://www.youtube.com/watch?v=BoFv6mlU5Uc"
     },
     {
       "user": "ploliugoy",
-      "link": "https://youtu.be/_N11U4EkPi8?si=YybCxYu8r3dz2qpw"
+      "link": "https://www.youtube.com/watch?v=_N11U4EkPi8"
     }
   ]
 }

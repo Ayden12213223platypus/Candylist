@@ -6,13 +6,11 @@
   "description": "",
   "download": "levels/DontLoseYourMotion.xml",
   "image": "images/DontLoseYourMotion.webp",
-  "tags": [
-"gravity", "pauseless"
-  ],
+  "tags": ["gravity", "pauseless"],
   "records": [
     {
       "user": "Limeapple",
-      "link": "https://youtu.be/hO7BJE9fogI"
+      "link": "https://www.youtube.com/watch?v=hO7BJE9fogI"
     }
   ]
 }

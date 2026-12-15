@@ -6,13 +6,11 @@
   "description": "",
   "download": "levels/HI.xml",
   "image": "images/HI.webp",
-  "tags": [
-"pauseless", "gravity", "pumps", "short"
-  ],
+  "tags": ["pauseless", "gravity", "pumps", "short"],
   "records": [
     {
       "user": "Limeapple",
-      "link": "https://youtu.be/ewFct5KaWdw"
+      "link": "https://www.youtube.com/watch?v=ewFct5KaWdw"
     }
   ]
 }

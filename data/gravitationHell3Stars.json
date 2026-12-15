@@ -6,9 +6,7 @@
   "description": "Made for Kaizo Level Contest.",
   "download": "levels/gravitation%20hell.xml",
   "image": "images/gravitation%20hell.webp",
-  "tags": [
-    "pauseless", "gravity", "slow"
-  ],
+  "tags": ["pauseless", "gravity", "slow"],
   "records": [
     {
       "user": "MinhPi",
@@ -16,7 +14,7 @@
     },
     {
       "user": "KONDUCKTOR",
-      "link": "https://youtu.be/RUlibemhCes?si=OQwuLAHSNcIILOLo"
+      "link": "https://www.youtube.com/watch?v=RUlibemhCes"
     },
     {
       "user": "Fachi",
@@ -24,7 +22,7 @@
     },
     {
       "user": "Yip",
-      "link": "https://youtu.be/UBhAF5TERjc"
+      "link": "https://www.youtube.com/watch?v=UBhAF5TERjc"
     }
   ]
 }
